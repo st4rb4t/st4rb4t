@@ -17,7 +17,7 @@ Leverage my homelab to emulate enterprise infrastructure and develop hand on exp
 
 - Infra Node for running services with traefik reverse proxy with split brain DNS on bare metal Alma Linux 
 
-Services: 
+### Services: 
 - Forejo 
 - Nextcloud 
 - Firefly iii 
@@ -29,14 +29,14 @@ Services:
 - Traefik
 - HashiCorp Vault 
 
-Network: 
+### Network: 
 - Router & Firewall: configured using VyOs emulates scriptable environment similar to that of JunOS on Protectcli VP2410 
 
 - Switching: Configured Multiple VLANs for network isolation between Server Client and IoT 
 
 - Premise: Scriptable environment that can be. replicated with consistency 
 
-Planned additions: 
+### Planned additions: 
 - Proxmox in place of Bare metal Alma for running LXC and isolated VMs 
 - Backups using Hetzner storage box  with Borg Backup 
 - IaC tooling lileTerraform/OpenTofu, Ansible/Chef/Puppet on my own containers and VMs 
